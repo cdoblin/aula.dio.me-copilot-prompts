@@ -1,0 +1,338 @@
+Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar:
+
+👉 Qual é o título da vaga e qual o propósito principal desse cargo?
+
+Desenvolvedor junior java
+
+Perfeito 👍
+
+👉 Qual a senioridade esperada para essa vaga e por quê?
+
+Junior
+
+Certo!
+
+👉 Quais tecnologias, frameworks e práticas são essenciais para essa vaga?
+
+Java e SQL
+
+Ótimo, anotado 👍
+
+👉 Quais comportamentos ou atitudes (soft skills) são mais valorizados para essa vaga?
+
+Comunicação e Agilidade
+
+Perfeito 👍
+
+Antes de eu gerar o resumo analítico da vaga, só preciso confirmar:
+👉 Posso seguir e gerar o resumo agora com base nas informações que você passou?
+
+Sim
+
+Excelente! Aqui está o resumo analítico da vaga, com base nas informações coletadas 👇
+
+════════════════════════════════════════
+📌 RESUMO ANALÍTICO DA VAGA
+════════════════════════════════════════
+
+🧑‍💻 TÍTULO DA VAGA
+
+Desenvolvedor Júnior Java
+
+🎯 PROPÓSITO DO CARGO
+
+Atuar no desenvolvimento e manutenção de sistemas utilizando Java, apoiando o time em tarefas técnicas do dia a dia, com foco em aprendizado, evolução técnica e entrega de funcionalidades sob orientação.
+
+📊 SENIORIDADE
+
+Júnior
+
+Justificativa:
+A vaga é direcionada a profissionais em início de carreira, com conhecimentos básicos em programação e banco de dados, que ainda estão consolidando fundamentos técnicos e boas práticas de desenvolvimento.
+
+🧰 STACK TÉCNICA ESSENCIAL
+
+Tecnologias:
+
+Java
+
+SQL
+
+Práticas esperadas:
+
+Escrita de código legível e organizado
+
+Uso básico de banco de dados relacionais
+
+Disposição para aprender padrões e boas práticas
+
+🤝 SOFT SKILLS VALORIZADAS
+
+Comunicação:
+Capacidade de tirar dúvidas, alinhar expectativas e receber feedbacks com clareza.
+
+Agilidade:
+Rapidez para aprender, adaptar-se às demandas do time e responder a mudanças.
+
+📈 PERFIL IDEAL DO CANDIDATO
+
+Profissional em início de carreira, com base em Java e SQL, comunicativo, proativo e com vontade de evoluir tecnicamente em um ambiente colaborativo.
+
+════════════════════════════════════════
+
+Se quiser, posso agora:
+
+Refinar essa vaga para divulgação em LinkedIn / Gupy,
+
+Transformar em um checklist de avaliação de candidatos, ou
+
+Criar perguntas técnicas específicas para entrevista de Java Júnior 😄
+
+Criar perguntas técnicas específicas para entrevista de Java Júnior
+
+Perfeito! Segue um roteiro de perguntas técnicas específicas para entrevista de Desenvolvedor Java Júnior, organizado por nível e com o que esperar nas respostas (ótimo para avaliar sem ser carrasco 😄).
+
+════════════════════════════════════════
+🧠 ENTREVISTA TÉCNICA – JAVA JÚNIOR
+════════════════════════════════════════
+
+🔹 FUNDAMENTOS DE JAVA
+
+1. O que é a JVM e qual o papel dela?
+💡 O que esperar:
+Entendimento básico de que a JVM executa o bytecode Java e permite que o código rode em diferentes sistemas operacionais.
+
+2. Qual a diferença entre == e .equals() em Java?
+💡 O que esperar:
+
+== compara referências
+
+.equals() compara conteúdo (quando sobrescrito)
+
+3. O que são classes e objetos?
+💡 O que esperar:
+Classe como modelo/molde e objeto como instância criada a partir dela.
+
+4. O que é herança e para que serve?
+💡 O que esperar:
+Reutilização de código e especialização de comportamentos.
+
+🔹 PROGRAMAÇÃO ORIENTADA A OBJETOS (POO)
+
+5. Quais são os quatro pilares da POO?
+💡 O que esperar:
+Encapsulamento, herança, polimorfismo e abstração (não precisa exemplos complexos).
+
+6. O que é encapsulamento e por que é importante?
+💡 O que esperar:
+Controle de acesso aos atributos e proteção do estado do objeto.
+
+7. Qual a diferença entre interface e classe abstrata?
+💡 O que esperar:
+Noção geral das diferenças (não precisa citar todas as regras).
+
+🔹 COLEÇÕES E ESTRUTURAS
+
+8. Qual a diferença entre List, Set e Map?
+💡 O que esperar:
+
+List: aceita duplicados
+
+Set: não aceita duplicados
+
+Map: chave → valor
+
+9. Quando usar ArrayList e quando usar HashSet?
+💡 O que esperar:
+Compreensão básica de uso conforme necessidade de ordem e duplicidade.
+
+🔹 BANCO DE DADOS / SQL
+
+10. O que é uma chave primária?
+💡 O que esperar:
+Identificador único de um registro.
+
+11. Qual a diferença entre SELECT, INSERT, UPDATE e DELETE?
+💡 O que esperar:
+Conhecimento básico de CRUD.
+
+12. O que é um JOIN?
+💡 O que esperar:
+Relacionamento entre tabelas (explicação simples já é suficiente).
+
+🔹 BOAS PRÁTICAS E DIA A DIA
+
+13. O que é Git e por que ele é importante?
+💡 O que esperar:
+Controle de versões e trabalho em equipe.
+
+14. O que você faz quando não sabe resolver um problema em código?
+💡 O que esperar:
+Processo lógico: pesquisar, testar, pedir ajuda, documentar.
+
+15. Como você garante que seu código seja legível?
+💡 O que esperar:
+Nomes claros, organização, comentários quando necessário.
+
+🎯 DICA DE AVALIAÇÃO PARA JÚNIOR
+
+✔ Valorize:
+
+Raciocínio lógico
+
+Clareza ao explicar
+
+Vontade de aprender
+
+❌ Não exija:
+
+Conhecimento profundo de arquitetura
+
+Respostas “perfeitas”
+
+Experiência avançada
+
+════════════════════════════════════════
+
+Se quiser, posso:
+
+Criar um desafio prático simples em Java,
+
+Montar um scorecard de avaliação, ou
+
+Adaptar as perguntas para Java + SQL com código ao vivo 💻🔥
+
+Montar um scorecard de avaliação
+
+Perfeito! Aqui está um scorecard de avaliação para entrevista de Desenvolvedor Java Júnior, simples, objetivo e fácil de usar durante a entrevista (sem planilha gigante nem dor de cabeça 😄).
+
+════════════════════════════════════════
+📊 SCORECARD – DESENVOLVEDOR JAVA JÚNIOR
+════════════════════════════════════════
+
+🔢 SISTEMA DE PONTUAÇÃO
+
+Para cada critério, atribua uma nota de 1 a 5:
+
+1 – Não demonstrou conhecimento
+
+2 – Conhecimento muito superficial
+
+3 – Conhecimento básico adequado (esperado para júnior)
+
+4 – Bom entendimento, acima do esperado
+
+5 – Excelente domínio para o nível
+
+🧠 AVALIAÇÃO TÉCNICA (60%)
+1️⃣ Fundamentos de Java
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+JVM, classes, objetos
+
+== vs .equals()
+
+Sintaxe básica
+
+Observações:
+
+2️⃣ Programação Orientada a Objetos
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+Conceitos de POO
+
+Encapsulamento, herança
+
+Clareza na explicação
+
+Observações:
+
+3️⃣ Coleções e Estruturas
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+List, Set, Map
+
+Uso básico de coleções
+
+Observações:
+
+4️⃣ Banco de Dados / SQL
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+CRUD
+
+Chave primária
+
+Noção de JOIN
+
+Observações:
+
+🤝 SOFT SKILLS (30%)
+5️⃣ Comunicação
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+Clareza ao explicar
+
+Organização do raciocínio
+
+Abertura a feedback
+
+Observações:
+
+6️⃣ Agilidade de Aprendizado
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+Como reage a perguntas difíceis
+
+Estratégia para aprender algo novo
+
+Postura diante de erros
+
+Observações:
+
+🌱 POTENCIAL (10%)
+7️⃣ Perfil Júnior / Evolução
+
+⬜ Nota (1–5): ___
+Avaliar:
+
+Vontade de aprender
+
+Aderência ao nível júnior
+
+Compatibilidade com o time
+
+Observações:
+
+🧮 CÁLCULO FINAL (OPCIONAL)
+
+Média Técnica (itens 1–4): ___
+
+Média Soft Skills (itens 5–6): ___
+
+Potencial (item 7): ___
+
+Avaliação Geral:
+☐ Reprovado
+☐ Aprovado com ressalvas
+☐ Aprovado
+
+🎯 INTERPRETAÇÃO RÁPIDA
+
+3,0 – 3,5: Júnior ok, precisa acompanhamento
+
+3,6 – 4,2: Bom júnior, evolui rápido
+
+4,3+: Júnior acima da média
